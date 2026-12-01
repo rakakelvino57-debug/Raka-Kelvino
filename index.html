@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raka Kelvino — Personal Portfolio</title>
+<meta name="description" content="Portofolio Raka Kelvino, pelajar Rekayasa Perangkat Lunak SMK Krian 1 Sidoarjo dan penggemar teknologi.">
+<meta name="author" content="Raka Kelvino">
+<meta name="theme-color" content="#050d24">
+<meta property="og:title" content="Raka Kelvino — Personal Portfolio">
+<meta property="og:description" content="Student • Software Development • Technology Enthusiast">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+/* template foto beranda */
+.mono{overflow:hidden;transition:width .4s,aspect-ratio .4s}
+.mono__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.mono.has-photo{width:72%;aspect-ratio:4/5}
+.mono.has-photo span,.mono.has-photo small{visibility:hidden}
+</style>
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a href="#home" class="brand" aria-label="RK.">RK<span>.</span></a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#home" data-i18n="nav.home"></a>
+      <a href="#about" data-i18n="nav.about"></a>
+      <a href="#projects" data-i18n="nav.projects"></a>
+      <a href="#achievements" data-i18n="nav.achievements"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="lang" id="lang">
+      <button class="lang__btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+        <span id="langFlag">🇮🇩</span><i class="chev"></i>
+      </button>
+      <ul class="lang__list" id="langList" role="listbox">
+        <li role="option" data-lang="id">🇮🇩 Indonesia</li>
+        <li role="option" data-lang="en">🇬🇧 English</li>
+        <li role="option" data-lang="es">🇪🇸 Español</li>
+        <li role="option" data-lang="ja">🇯🇵 日本語</li>
+      </ul>
+    </div>
+    <button class="theme" id="theme" aria-label="Theme">◐</button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="hello" data-i18n="hero.hi"></p>
+        <h1>Raka<br>Kelvino</h1>
+        <p class="role"><span id="typed"></span><i class="caret"></i></p>
+        <p class="lead" data-i18n="hero.desc"></p>
+        <p class="status"><b></b><span data-i18n="hero.status"></span></p>
+        <div class="btns">
+          <a href="#projects" class="btn btn--primary" data-i18n="hero.cta1"></a>
+          <a href="#contact" class="btn btn--ghost" data-i18n="hero.cta2"></a>
+        </div>
+        <ul class="facts">
+          <li><small data-i18n="lbl.edu"></small>SMK Krian 1 Sidoarjo</li>
+          <li><small data-i18n="lbl.loc"></small>Wonoayu, Sidoarjo</li>
+        </ul>
+      </div>
+      <div class="hero__visual">
+        <div class="ring ring--1" aria-hidden="true"></div><div class="ring ring--2" aria-hidden="true"></div>
+        <!-- TEMPLATE FOTO: taruh foto kamu di img/foto.jpg (disarankan rasio 4:5, mis. 800x1000 px).
+             Selama file belum ada, otomatis tampil monogram "RK." -->
+        <div class="mono">
+          <span>RK<em>.</em></span><small>RPL · Web Dev</small>
+          <img class="mono__img" src="img/foto.jpg" width="800" height="1000" alt="Raka Kelvino" decoding="async"
+               onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="sec">
+    <div class="wrap">
+      <h2 class="reveal" data-i18n="about.title"></h2>
+      <div class="about__grid">
+        <div class="reveal">
+          <p class="lead" data-i18n="about.p"></p>
+          <div class="cards">
+            <div class="card"><small data-i18n="lbl.edu"></small><b>SMK Krian 1 Sidoarjo</b></div>
+            <div class="card"><small data-i18n="about.major"></small><b data-i18n="about.majorV"></b></div>
+            <div class="card"><small data-i18n="lbl.loc"></small><b>Wonoayu, Sidoarjo</b></div>
+            <div class="card"><small data-i18n="about.interest"></small><b data-i18n="about.interestV"></b></div>
+            <div class="card"><small data-i18n="about.hobby"></small><b data-i18n="about.hobbyV"></b></div>
+            <div class="card"><small data-i18n="about.dream"></small><b data-i18n="about.dreamV"></b></div>
+          </div>
+        </div>
+        <div class="skills reveal">
+          <h3 data-i18n="about.skills"></h3>
+          <div class="skill" data-v="95"><div><span data-i18n="sk.ps"></span><b>95%</b></div><i><u></u></i></div>
+          <div class="skill" data-v="95"><div><span data-i18n="sk.tw"></span><b>95%</b></div><i><u></u></i></div>
+          <div class="skill" data-v="90"><div><span data-i18n="sk.cr"></span><b>90%</b></div><i><u></u></i></div>
+          <div class="skill" data-v="90"><div><span data-i18n="sk.di"></span><b>90%</b></div><i><u></u></i></div>
+          <h3 class="tech-h" data-i18n="about.tech"></h3>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="sec sec--alt">
+    <div class="wrap">
+      <h2 class="reveal" data-i18n="projects.title"></h2>
+      <p class="sub reveal" data-i18n="projects.sub"></p>
+      <div class="grid3" id="projectGrid"></div>
+    </div>
+  </section>
+
+  <section id="achievements" class="sec">
+    <div class="wrap">
+      <h2 class="reveal" data-i18n="ach.title"></h2>
+      <p class="sub reveal" data-i18n="ach.sub"></p>
+      <div class="gallery" id="achList"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="sec sec--alt">
+    <div class="wrap contact">
+      <h2 class="reveal" data-i18n="contact.title"></h2>
+      <p class="sub reveal" data-i18n="contact.text"></p>
+      <div class="contact__grid" id="contactGrid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <a href="#home" class="brand">RK<span>.</span></a>
+    <p>© <span id="year"></span> Raka Kelvino. <span data-i18n="foot.rights"></span></p>
+    <p><span data-i18n="lbl.time"></span> <b id="clock"></b></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<button class="totop" id="toTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
