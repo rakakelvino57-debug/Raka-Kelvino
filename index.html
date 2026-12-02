@@ -16,9 +16,11 @@
 <link rel="stylesheet" href="style.css">
 <style>
 /* template foto beranda */
+/* template foto beranda */
 .mono{overflow:hidden;transition:width .4s,aspect-ratio .4s}
-.mono__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.mono__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block;opacity:0;filter:blur(12px);transform:scale(1.03);transition:opacity .9s,filter .9s,transform .9s}
 .mono.has-photo{width:72%;aspect-ratio:4/5}
+.mono.has-photo .mono__img{opacity:1;filter:blur(0);transform:scale(1)}
 .mono.has-photo span,.mono.has-photo small{visibility:hidden}
 </style>
 </head>
@@ -45,6 +47,17 @@
         <li role="option" data-lang="en">🇬🇧 English</li>
         <li role="option" data-lang="es">🇪🇸 Español</li>
         <li role="option" data-lang="ja">🇯🇵 日本語</li>
+        <li role="option" data-lang="zh">🇨🇳 中文</li>
+        <li role="option" data-lang="ko">🇰🇷 한국어</li>
+        <li role="option" data-lang="fr">🇫🇷 Français</li>
+        <li role="option" data-lang="de">🇩🇪 Deutsch</li>
+        <li role="option" data-lang="ar">🇸🇦 العربية</li>
+        <li role="option" data-lang="ru">🇷🇺 Русский</li>
+        <li role="option" data-lang="pt">🇵🇹 Português</li>
+        <li role="option" data-lang="it">🇮🇹 Italiano</li>
+        <li role="option" data-lang="nl">🇳🇱 Nederlands</li>
+        <li role="option" data-lang="tr">🇹🇷 Türkçe</li>
+        <li role="option" data-lang="hi">🇮🇳 हिन्दी</li>
       </ul>
     </div>
     <button class="theme" id="theme" aria-label="Theme">◐</button>
@@ -75,10 +88,16 @@
         <!-- TEMPLATE FOTO: taruh foto kamu di img/foto.jpg (disarankan rasio 4:5, mis. 800x1000 px).
              Selama file belum ada, otomatis tampil monogram "RK." -->
         <div class="mono">
-          <span>RK<em>.</em></span><small>RPL · Web Dev</small>
-          <img class="mono__img" src="img/foto.jpg" width="800" height="1000" alt="Raka Kelvino" decoding="async"
-               onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()">
-        </div>
+  <span>RK<em>.</em></span>
+  <small>RPL · Web Dev</small>
+  <img class="mono__img"
+    src="https://plain-apac-prod-public.komododecks.com/202612/01/C7T9Rvn7hmS3FTrqbAGh/image.jpg"
+    width="768" height="1023"
+    alt="Raka Kelvino"
+    decoding="async"
+    onload="setTimeout(()=>this.parentNode.classList.add('has-photo'),1200)"
+    onerror="this.remove()">
+</div>
       </div>
     </div>
   </section>
@@ -100,9 +119,9 @@
         </div>
         <div class="skills reveal">
           <h3 data-i18n="about.skills"></h3>
-          <div class="skill" data-v="95"><div><span data-i18n="sk.ps"></span><b>95%</b></div><i><u></u></i></div>
+          <div class="skill" data-v="90"><div><span data-i18n="sk.ps"></span><b>90%</b></div><i><u></u></i></div>
           <div class="skill" data-v="95"><div><span data-i18n="sk.tw"></span><b>95%</b></div><i><u></u></i></div>
-          <div class="skill" data-v="90"><div><span data-i18n="sk.cr"></span><b>90%</b></div><i><u></u></i></div>
+          <div class="skill" data-v="95"><div><span data-i18n="sk.cr"></span><b>95%</b></div><i><u></u></i></div>
           <div class="skill" data-v="90"><div><span data-i18n="sk.di"></span><b>90%</b></div><i><u></u></i></div>
           <h3 class="tech-h" data-i18n="about.tech"></h3>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
